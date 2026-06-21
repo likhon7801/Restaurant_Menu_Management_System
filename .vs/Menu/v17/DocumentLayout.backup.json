@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\views\\menu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\views\\menu\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\data\\menucontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\data\\menucontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\models\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\models\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\models\\dishingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\models\\dishingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\models\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\models\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|c:\\users\\asus\\desktop\\asp.net core\\menu\\menu\\migrations\\20260620044406_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B522215A-594B-4F9E-8EDF-708F63B3E8FE}|Menu\\Menu.csproj|solutionrelative:menu\\migrations\\20260620044406_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Menu\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Menu\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T05:32:07.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Menu\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Menu\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T04:28:51.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Menu\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Menu\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T03:59:01.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Menu\\Details.cshtml",
+              "RelativeDocumentMoniker": "Menu\\Views\\Menu\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Menu\\Details.cshtml",
+              "RelativeToolTip": "Menu\\Views\\Menu\\Details.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T05:56:34.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Menu\\Index.cshtml",
+              "RelativeDocumentMoniker": "Menu\\Views\\Menu\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Views\\Menu\\Index.cshtml",
+              "RelativeToolTip": "Menu\\Views\\Menu\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T04:52:26.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "Menu\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "Menu\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T04:48:25.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Program.cs",
+              "RelativeDocumentMoniker": "Menu\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Program.cs",
+              "RelativeToolTip": "Menu\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T04:36:02.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\appsettings.json",
+              "RelativeDocumentMoniker": "Menu\\appsettings.json",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\appsettings.json",
+              "RelativeToolTip": "Menu\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-20T04:32:23.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Data\\MenuContext.cs",
+              "RelativeDocumentMoniker": "Menu\\Data\\MenuContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Data\\MenuContext.cs",
+              "RelativeToolTip": "Menu\\Data\\MenuContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T03:18:46.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DishIngredient.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\DishIngredient.cs",
+              "RelativeDocumentMoniker": "Menu\\Models\\DishIngredient.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\DishIngredient.cs",
+              "RelativeToolTip": "Menu\\Models\\DishIngredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T03:05:05.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dish.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\Dish.cs",
+              "RelativeDocumentMoniker": "Menu\\Models\\Dish.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\Dish.cs",
+              "RelativeToolTip": "Menu\\Models\\Dish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T02:57:24.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260620044406_Initial migration.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Migrations\\20260620044406_Initial migration.cs",
+              "RelativeDocumentMoniker": "Menu\\Migrations\\20260620044406_Initial migration.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Migrations\\20260620044406_Initial migration.cs",
+              "RelativeToolTip": "Menu\\Migrations\\20260620044406_Initial migration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T04:44:06.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Ingredient.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\Ingredient.cs",
+              "RelativeDocumentMoniker": "Menu\\Models\\Ingredient.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\Ingredient.cs",
+              "RelativeToolTip": "Menu\\Models\\Ingredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T03:03:43.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Menu\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Asp.Net Core\\Menu\\Menu\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Menu\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T03:03:07.039Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

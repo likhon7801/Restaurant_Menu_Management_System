@@ -1,0 +1,35 @@
+﻿@model Menu.Models.Dish;
+@{
+    ViewData["Title"] = "Details";
+
+}
+<div class="row">
+     <div class=" col-6">
+
+            <div class="d-flex justify-content-center">
+                <h3>@Model.Name</h3>
+            </div>
+            <div class="d-flex justify-content-center">
+                <img src=" @Model.ImageUrl" style="width:70%" />
+            </div>
+             
+            <div class="d-flex justify-content-center">
+                @Model.price.ToString("N2")$
+            </div>
+            <div class="d-flex justify-content-center">
+               <h5>Ingrdient:</h5>
+                @foreach(var item in Model.DishIngredients)
+            {
+                <i> @item.Ingredient.Name, </i>
+            }
+
+            </div>
+
+             
+               <a class="btn btn-info" asp-action="Index">Back to menu</a>
+
+             
+
+    
+
+</div>
