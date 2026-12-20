@@ -22,8 +22,6 @@ ASP.NET Core MVC.
 4. Run migrations: `Update-Database`
 5. Press F5 to run the project
 
-## Screenshots
-(add 2-3 screenshots here)
 
 ## Author
 Md. Likhon Sarker
